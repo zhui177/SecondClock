@@ -1,0 +1,38 @@
+# Gradle / Android Studio local state
+.gradle/
+.idea/
+*.iml
+local.properties
+
+# Build outputs
+build/
+app/build/
+app/release/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Generated Android artifacts
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+*.jar
+!gradle/wrapper/gradle-wrapper.jar
+!app/libs/
+
+# Signing keys and credentials
+*.jks
+*.keystore
+*.p12
+*.pem
+*.key
+signing.properties
+keystore.properties
+
+# Logs and OS files
+*.log
+*.hprof
+.DS_Store
+Thumbs.db
